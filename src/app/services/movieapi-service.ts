@@ -33,7 +33,7 @@ export class MovieapiService {
   }
 
   private _http=inject(HttpClient);
-  private _baseUrl = "http://www.omdbapi.com/";
+  private _baseUrl = "https://www.omdbapi.com/";
   private _apiKey = "3adf2edb";
 
 constructor() {
