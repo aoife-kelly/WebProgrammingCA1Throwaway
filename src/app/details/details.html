@@ -1,0 +1,12 @@
+@if (movie) {
+  <div class="card p-3">
+    <img [src]="movie.Poster" alt=" {{ movie.Title}} poster" class="mb-3"/>
+    <h2>{{ movie.Title }}</h2>
+    <p><strong>Year:</strong> {{ movie.Year }}</p>
+    <p><strong>Genre:</strong> {{ movie.Genre }}</p>
+    <p><strong>Director:</strong> {{ movie.Director }}</p>
+    <p><strong>Plot:</strong> {{ movie.Plot }}</p>
+  </div>
+} @else {
+  <p> Loading movie details...</p>
+}

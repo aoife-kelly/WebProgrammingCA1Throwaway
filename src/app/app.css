@@ -1,0 +1,32 @@
+.navbar {
+    background: #ffe6f2;
+    padding: 10px 0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    justify-content: center; /* had to add here to override bootstrap */ 
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-link {
+    color: #fac1dd;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+    background: #fac1dd;
+    color: white;
+}
+
+.nav-link.active {
+    background: #fac1dd;
+    color: white;
+}

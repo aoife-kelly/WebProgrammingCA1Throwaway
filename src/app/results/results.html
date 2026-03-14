@@ -1,0 +1,17 @@
+<div class="results-grid">
+    @for (movie of movies(); track $index) {
+        <div class="movie-card" (click)="goToDetails(movie.imdbID)">
+            <img [src]="movie.Poster" alt=" {{ movie.Title }} poster"/>
+        <h5>{{ movie.Title }}</h5>
+        </div>
+    }
+
+<div class="pagination-container d-flex mt-4 d-flex justify-content-center align-items-center gap-3 mt-4">
+    <button class="pagination-btn" 
+    (click)="movieService.previousPage()"
+    [disabled]="movieService.currentPage() === 1">Previous</button>
+    <button class="pagination-btn" 
+    (click)="movieService.nextPage()"
+    [disabled]="movieService.currentPage() === movieService.maxPages()">Next</button>
+
+</div>

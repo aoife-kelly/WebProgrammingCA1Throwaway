@@ -1,0 +1,20 @@
+<div class="card p-3 shadow-sm search-card">
+  <form class="row g-2 align-items-center" (submit)="searchMovie(); $event.preventDefault()">
+
+    <div class="col-9">
+      <input
+        type="text"
+        class="form-control search-input"
+        placeholder="Search movies..."
+        [(ngModel)]="title"
+        name="title"
+      />
+    </div>
+
+    <div class="col-3">
+      <button class="btn w-100 search-btn">
+        Search
+      </button>
+    </div>
+  </form>
+</div>

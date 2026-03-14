@@ -1,0 +1,20 @@
+.about-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: ffe6f2;
+    border-radius: 12px;
+    border: 2px solid #ff4da6;
+}
+
+.about-container h2 {
+    color: #ff4da6;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-container p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}

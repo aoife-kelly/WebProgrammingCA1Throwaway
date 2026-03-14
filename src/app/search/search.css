@@ -1,0 +1,28 @@
+.search-card {
+  background-color: #ffe6f2; /* i prefer using this than var tbh */
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  position: sticky; /* i want to kleep it in place when i scroll down the page */
+  top: 0;
+  z-index: 1000;
+}
+
+.search-input {
+  border-radius: 30px;
+  padding-left: 15px;
+}
+
+.search-btn {
+  background-color: #ff1a8c; /* same as above */
+  color: white;
+  border-radius: 30px;
+  font-weight: 600;
+}
+
+.search-btn:hover {
+  background-color: #ff1a8c;
+}
+
+/* search is always active bc i want the search bar to always show
+i can't think properly to think of hwo to make it not always highlighted
+because of this rn */
